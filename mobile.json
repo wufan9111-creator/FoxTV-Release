@@ -1,6 +1,6 @@
 {
-  "code": 547,
-  "name": "5.4.7",
-  "desc": "1. 合并「音轨」与「视轨」为「音视轨」按钮\n2.修复横屏「清晰度」弹窗切换其他线路后视频不切换的 Bug\n",
-  "url": "https://github.com/wufan9111-creator/FoxTV-Release/releases/download/v5.4.7/mobile-arm64_v8a.apk"
+  "code": 548,
+  "name": "5.4.8",
+  "desc": "1. 合并「音轨」与「视轨」为「音视轨」按钮\n2. 修复横屏「清晰度」弹窗切换其他线路后视频不切换的 Bug",
+  "url": "https://github.com/wufan9111-creator/FoxTV-Release/releases/download/v5.4.8/mobile-arm64_v8a.apk"
 }
